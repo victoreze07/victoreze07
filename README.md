@@ -9,11 +9,9 @@
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-CKA-blue?style=for-the-badge&logo=kubernetes)
 ![ArgoCD](https://img.shields.io/badge/ArgoCD-GitOps-orange?style=for-the-badge&logo=argo)
 
-Cloud & DevOps Engineer with 7+ years of experience designing, automating, and supporting secure, highly available production environments on AWS and Azure. I specialize in building scalable infrastructure with Terraform, Kubernetes, EKS, Argo CD, Helm, and CI/CD pipelines.
-
-With a strong background in Microsoft SQL Server and cloud database administration, I bring deep expertise in performance tuning, database migrations, observability, security, and disaster recovery. I’m passionate about automation, reliability engineering, and improving developer workflows through well‑designed cloud platforms.
-
-I’ve consistently helped teams reduce manual operations, strengthen security, accelerate deployments, and maintain business‑critical systems in fast‑paced enterprise environments.
+I am a Cloud and DevOps Engineer with over 10 years of experience in IT, specializing in building, automating, and maintaining secure and reliable production environments across AWS and Azure. Throughout my career, I have worked extensively with Kubernetes, Terraform, CI/CD pipelines, database administration, infrastructure monitoring, and disaster recovery.
+Alongside my DevOps background, I have gained hands-on experience developing Generative AI applications, building RAG pipelines, and designing multi-agent workflows. My AI experience includes prompt engineering, LLM response evaluation, retrieval quality assessment, output validation, and human review.
+I enjoy solving complex technical problems, improving system reliability, and finding practical ways to integrate AI into existing business workflows. My combination of cloud engineering and AI expertise allows me to approach challenges from both an infrastructure and an application perspective.
 
 ---
 
@@ -41,7 +39,12 @@ I’ve consistently helped teams reduce manual operations, strengthen security, 
 - 🗄️ Databases: SQL Server, PostgreSQL, MySQL, Amazon RDS, Azure SQL
 - 🎯 Certified Kubernetes Administrator (CKA)
 - 🎯 HashiCorp Terraform Associate
-
+- 🤖 Generative AI: OpenAI, ChatGPT, Claude, Gemini
+- 🧠 LLM Applications: RAG, Agent Orchestration, Prompt Engineering, Tool Calling
+- 🔍 LLM Evaluation: Response Accuracy, Hallucination Detection, Retrieval Relevance, Output Validation
+- 🎯 Technical AI Training: Human Review, Evaluation Frameworks, AI Training Materials
+- 🎯 Microsoft Certified: Azure Database Administrator Associate
+- 🎯 Project Management Professional (PMP®)
 ---
 
 ## 💻 Technical Skills
@@ -61,6 +64,10 @@ I’ve consistently helped teams reduce manual operations, strengthen security, 
 - **Security:** OWASP Top 10 | SonarQube | Trivy | IAM & RBAC | Kubernetes Security | DevSecOps
 
 - **Databases:** SQL Server | PostgreSQL | MySQL | Amazon RDS | Amazon Aurora | Redis | DynamoDB
+  
+- **Generative AI:** OpenAI APIs | ChatGPT | Anthropic Claude | Google Gemini | RAG | Embeddings | Vector Search | Agent Orchestration | Tool Calling | Prompt Engineering | FastAPI | Celery
+
+- **LLM Evaluation & Technical Training:** Evaluation harnesses | Response accuracy | Hallucination | Detection | Retrieval Relevance | Structured Output Validation | Human Review | Guardrails | AI training  materials
 
 ---
 

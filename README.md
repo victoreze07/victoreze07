@@ -1,6 +1,6 @@
 # Hi, I'm Victor! 👋
 
-### DevOps & Cloud Engineer | Database Administrator
+### DevOps & Cloud Engineer | Database Administrator | Generative AI & LLM Evaluation Engineer
 
 ![AWS](https://img.shields.io/badge/AWS-Cloud-orange?style=for-the-badge&logo=amazonaws)
 ![Azure](https://img.shields.io/badge/Azure-Cloud-blue?style=for-the-badge&logo=microsoftazure)
